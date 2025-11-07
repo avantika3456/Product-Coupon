@@ -18,6 +18,8 @@ public class Coupon {
     private double discounvalue;
     private LocalDate expirdate;
     private discountType discountType;
+    private String category;
+
 
     public Long getId() {
         return id;
@@ -57,5 +59,13 @@ public class Coupon {
 
     public void setDiscountType(discountType discountType) {
         this.discountType = discountType;
+    }
+
+    public String getCategory() {
+        return category;
+    }
+
+    public void setCategory(String category) {
+        this.category = category;
     }
 }
